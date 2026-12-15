@@ -1,22 +1,28 @@
-# The 5 A.M. Alarm Clock Text-Off
+# Missed the 9 AM Call? Best One-Line Excuse Wins
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192)
-[![Python](https://img.shields.io/badge/python-3.x-green)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)
+[![make.fun](https://make.fun/badge/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192.svg)](https://make.fun/c/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192/samidyt/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192-makefun/rank.svg)](https://make.fun/c/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192/samidyt/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192-makefun/reward.svg)](https://make.fun/c/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192)
 
-A make.fun bounty entry: a program that writes one short funny line —
-the text an alarm clock would send its owner at 5 A.M., ending with a
-period — to `entry.txt` in the output directory
-(`MAKEFUN_OUTPUT_DIR`, default `/output`).
+An entry for [Missed the 9 AM Call? Best One-Line Excuse Wins](https://make.fun/bounty/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192) on make.fun.
 
-## Run
+## What it does
+
+`main.py` writes one short excuse for missing a 9 AM call to
+`/output/entry.txt`:
+
+> Sorry I missed 9 AM: I was punctual in the wrong meeting and only realized at 'welcome to onboarding'.
+
+The excuse dodges the worn alarm-clock and traffic lines: the sender was
+on time, just confidently in the wrong meeting, and the onboarding reveal
+lands the punch at the end of the line.
+
+## Run it
 
 ```sh
 python3 main.py
-# or, with a custom output directory:
-MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
 ```
 
-## Entry
-
-> I learned to text because screaming at you at 5 A.M. was starting to feel impersonal.
+The entry is written to `/output/entry.txt` (or
+`$MAKEFUN_OUTPUT_DIR/entry.txt` when set). The gate requires 1–120 UTF-8
+characters; this entry is 102 characters.
